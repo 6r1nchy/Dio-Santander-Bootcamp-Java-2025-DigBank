@@ -1,4 +1,8 @@
-## dig-bank
+# Dig Bank com Java
+
+> Quarto projeto do bootcamp de Java Dio/Santander.
+
+## Sobre
 Projeto Java de um sistema bancário orientado a objetos, com simulação de contas correntes e poupança, e funcionalidades como depósito, saque e transferência entre contas.
 
 ### Objetivo
